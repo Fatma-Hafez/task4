@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.headr{
+    width: 90%;
+    height: 40px;
+    background-color: rgb(112, 75, 75);
+    margin-left: 80px;
+    position: fixed;
+    top: 10px;
+    border-radius: 10px;
+   
+}
+
+.img-headr{
+    width: 130px;
+    height: 40px;
+    margin-left: 40px;
+}
+
+.list{
+    list-style: none;
+    float: right;
+    margin-top: 10px;
+
+}
+
+
+.list li{
+    display: inline;
+    margin-right: 20px;
+    color: aliceblue;
+    background-color: rgb(70, 3, 3);
+    padding: 4px 10px;
+}
+
+.list li:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+
+}
+h2{
+    
+    text-align: center;
+    font-size: 30px;
+    margin-top: 100px;
+
+}
+.div1,.div2 ,.div3{
+    width: 250px;
+    height: 465px;
+    border: 2px solid rgb(85, 10, 10);
+    float: left;
+    margin-top: 100px;
+    margin-left: 150px;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+h3{
+    padding-top: 15px;
+    font-size: 25px;
+}
+
+
+.lin1{
+    width: 55px;
+    height: 3px;
+    margin: 15px auto;
+    background-color: rgb(59, 11, 27);
+}
+
+.circl{
+    width: 100px;
+    height: 100px;
+    border: 1px solid green;
+    border-radius: 50%;
+    margin: auto;
+}
+
+p{
+    font-size: 17px;
+}
+
+hr{
+    width: 200px;
+    height: 3px;
+    margin: auto;
+    background-color: rgb(59, 11, 27);
+}
+
+button{
+    width: 110px;
+    height: 35px;
+    font-size: 16px;
+    text-transform: uppercase;
+    background-color: rgb(131, 12, 12);
+    color: aliceblue;
+    border: 1px solid   rgb(131, 12, 12);
+    border-radius: 10px;
+
+}
+
+button:hover{
+    background-color: white;
+    border: 2px solid black;
+    color: black;
+    font-weight: bold;
+
+}
